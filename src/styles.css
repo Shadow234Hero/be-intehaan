@@ -1,0 +1,47 @@
+:root {
+  font-family: Jost, ui-sans-serif, system-ui, sans-serif;
+  color: #f3e6d2;
+  background: #3a0a13;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: "Bodoni Moda", serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid #e9c88b;
+  outline-offset: 3px;
+}
+
+.not-found {
+  max-width: 40rem;
+  margin: 15vh auto;
+  padding: 2rem;
+}
+
+.not-found a {
+  color: #e9c88b;
+}
